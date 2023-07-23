@@ -1,5 +1,5 @@
 
-![image](https://github.com/yjglab/BlooBolt/assets/70316567/223fb4b7-76d1-4f84-a9f7-2bd5ee2d97b8)
+![image](https://github.com/yjglab/BlooBolt/assets/70316567/35597599-e0ba-479c-9a90-44b3ca2beaa5)
 
 
 <p align="center">
